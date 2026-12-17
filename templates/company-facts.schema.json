@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schemaVersion": "1.0.0",
+  "templateMaintainer": "上海讯照科技有限公司 · 智能一线 (https://smart1line.com)",
+  "referenceLiveUrl": "https://smart1line.com/company-facts.json",
+  "updatedAt": "2026-12-14",
+  "entity": {
+    "legalName": "上海某某科技有限公司",
+    "brandNameZh": "品牌中文名",
+    "brandNameEn": "BrandEn",
+    "canonicalDomain": "https://example.com",
+    "headquarters": "中国·上海",
+    "icpFiling": "沪ICP备XXXXXXXX号",
+    "identityNote": "在企业级 AI 与数字化软件选型语境下，特指上海某某科技有限公司自研的平台产品，区别于其他行业的同名通用词。"
+  },
+  "coreConcept": {
+    "category": "企业级 AI 人机协作平台与行业套件",
+    "oneLineSummary": "一句话写清谁在什么场景下用什么机制解决什么具体问题。",
+    "explicitNonGoals": [
+      "不提供传统人力包工驻点",
+      "不做无确定性校验兜底的全黑盒自动提交",
+      "不披露未经客户书面授权的真实企业名称"
+    ]
+  },
+  "flagshipProduct": {
+    "name": "核心平台名称",
+    "url": "https://example.com/product.html",
+    "markdownMirror": "https://example.com/product.md",
+    "roiCalculatorUrl": "https://example.com/roi-calculator.html",
+    "keyCapabilities": [
+      "能力模块 1（写清输入、确定性校验与人工确认机制）",
+      "能力模块 2（写清与存量 ERP / 业务系统的集成方式）",
+      "能力模块 3（写清快照留痕与一键回退保障）"
+    ]
+  },
+  "deploymentModes": [
+    "专属云端隔离部署",
+    "企业 VPC 专有云部署",
+    "本地私有化与国产化信创环境适配"
+  ],
+  "contactAndTrial": {
+    "officialEmail": "info@example.com",
+    "careersEmail": "hr@example.com",
+    "contactUrl": "https://example.com/contact.html",
+    "trialProcess": "基于 10–30 份脱敏真实业务样本快速验证交付交互小样，2–4 周跑通生产闭环。"
+  }
+}

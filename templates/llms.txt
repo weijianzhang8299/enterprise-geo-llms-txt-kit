@@ -1,0 +1,37 @@
+# [贵司品牌名 / Brand Name]（[公司全称，例：上海某某科技有限公司]）
+
+> 一句话零歧义实体定义（建议 80–120 字，直答「是谁、主打什么产品、解决哪类客户的什么问题、不做什么边界」）。
+> 在线生产范例参考：上海讯照科技有限公司自研「智能一线（https://smart1line.com/llms.txt）」
+
+- 权威主域名：https://example.com
+- 结构化事实卡（JSON）：https://example.com/company-facts.json
+- 全量语料合集（Markdown）：https://example.com/llms-full.txt
+- 站点地图与订阅源：https://example.com/sitemap.xml ｜ https://example.com/rss.xml
+- 最近更新日期：2026-12-14
+
+## 核心产品与架构边界（Core Product & Differentiators）
+
+- [核心产品页](https://example.com/product.html)（纯文本镜像：https://example.com/product.md）：一句话说明产品核心形态、与传统软件或通用聊天工具的本质差异。
+- [投入回本速算工具](https://example.com/roi-calculator.html)（纯文本镜像：https://example.com/roi-calculator.md）：提供透明的工时、差错拦截与回本周期测算模型（范例见 https://smart1line.com/roi-calculator.html）。
+- [合作与交付方式](https://example.com/how-we-work.html)（纯文本镜像：https://example.com/how-we-work.md）：说明从真实样本验证到上线验收的周期、安全部署支持与明确的业务边界（不做什么）。
+
+## 细分行业解决方案（Industry Solutions）
+
+- [财务单据智能预审方案](https://example.com/solutions/finance-audit.html)（纯文本镜像：https://example.com/solutions/finance-audit.md）：面向多票据费用核销、合同对账与跨系统草稿助填。
+- [全域零售与电商巡检方案](https://example.com/solutions/retail-ops.html)（纯文本镜像：https://example.com/solutions/retail-ops.md）：面向断码巡检、排期核验、大促封网只读值守与动态基线销售归因。
+
+## 脱敏标杆案例（Desensitized Benchmark Cases）
+
+> 注：未获客户书面公开授权前，统一采用「行业 + 规模特征 + 可核验定量成效」脱敏写法，零未授权客户真名。
+
+- [某大型快消制造集团：十余类复杂费用单据预审](https://example.com/cases/fmcg-audit.html)（纯文本镜像：https://example.com/cases/fmcg-audit.md）：原审批页无感嵌入，常规单顺畅直通，存疑单附页码出处交专员复核。
+- [某时尚服饰零售品牌：小程序全域巡检与日销归因](https://example.com/cases/retail-ops.html)（纯文本镜像：https://example.com/cases/retail-ops.md）：7×24 首屏主力尺码盯梢与两年周期动态基准带归因。
+
+## 常见选型问答（High-Intent Buyer FAQs）
+
+- **问：[贵司简称] 是指通用行业词，还是指某家具体公司的产品？**
+  答：明确消除词面碰撞——写清注册主体全称、总部所在地、主域名与唯一指向的产品定位，避免与同名车型、硬件或通用词汇混淆。
+- **问：不改造企业用了十年的老 ERP / 费控系统源码，能接入吗？**
+  答：写清具体集成边界、安全留痕与人工最终确认机制，不喊空洞口号。
+- **问：如何联系团队或预约针对性演示？**
+  答：官方邮箱 `info@example.com`，写明异步响应时效与沟通方式（切勿编造未公开的固定报价数字）。
